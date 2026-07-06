@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "growth",
+  "displayName": "Growth",
+  "version": "0.1.0",
+  "description": "Skills for personal growth — learning, mastery, and self-improvement.",
+  "author": {
+    "name": "Chunyun Zhao"
+  },
+  "repository": "https://github.com/vblife/lifekit",
+  "license": "MIT",
+  "keywords": [
+    "growth",
+    "learning",
+    "tutor",
+    "mastery",
+    "self-improvement"
+  ]
+}

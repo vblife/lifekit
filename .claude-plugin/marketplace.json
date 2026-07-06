@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "lifekit",
+  "description": "A growing kit of Claude Code agent skills for life and productivity.",
+  "owner": { "name": "Chunyun Zhao" },
+  "plugins": [
+    {
+      "name": "growth",
+      "source": "./plugins/growth",
+      "displayName": "Growth",
+      "description": "Skills for personal growth — learning, mastery, and self-improvement.",
+      "version": "0.1.0",
+      "author": { "name": "Chunyun Zhao" },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["growth", "learning", "tutor", "mastery", "self-improvement"]
+    }
+  ]
+}
