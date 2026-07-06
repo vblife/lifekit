@@ -1,0 +1,18 @@
+{
+  "name": "lifekit",
+  "owner": { "name": "Chunyun Zhao" },
+  "metadata": {
+    "description": "A growing kit of agent skills for life and productivity."
+  },
+  "plugins": [
+    {
+      "name": "growth",
+      "source": "plugins/growth",
+      "description": "Skills for personal growth — learning, mastery, and self-improvement.",
+      "version": "0.1.0",
+      "author": { "name": "Chunyun Zhao" },
+      "license": "MIT",
+      "keywords": ["growth", "learning", "tutor", "mastery", "self-improvement"]
+    }
+  ]
+}
